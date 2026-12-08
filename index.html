@@ -562,7 +562,7 @@ window.DF_LOGO="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCA
         <div class="tiny">عيادتك</div>
         <div class="h3 ell" id="cl-name"></div>
       </div>
-      <span class="pill">تغيير</span>
+      <span class="pill">خروج</span>
     </div>
     <div class="row hdr">
       <div class="gr">
@@ -1462,18 +1462,6 @@ const Book = {
     const tomorrow = new Date(d - d.getTimezoneOffset()*60000).toISOString().slice(0,10);
 
     $('#view').innerHTML = `
-      <div class="card">
-        <div class="row">
-          ${c.logo ? `<img class="cllogo img" src="${esc(c.logo)}" alt="">`
-                   : `<div class="av">${esc((c.name || '?').charAt(0))}</div>`}
-          <div class="gr">
-            <div class="h3 ell">${esc(c.app_name || c.name)}</div>
-            <div class="tiny ell">${esc(c.doctor_name || '')}</div>
-          </div>
-          <button class="btn gh sm" onclick="Clinic.show()">تغيير</button>
-        </div>
-      </div>
-
       <div class="card">
         <div class="lbl">معلوماتك</div>
         <div class="al g"><span>✓</span><span>
